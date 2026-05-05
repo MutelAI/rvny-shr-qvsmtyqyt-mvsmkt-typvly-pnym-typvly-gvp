@@ -1,0 +1,11 @@
+{
+  "primary_color": "rose",
+  "secondary_color": "emerald",
+  "hero_gradient": "from-rose-900 via-rose-800 to-pink-900",
+  "contact_gradient": "from-emerald-900 via-teal-900 to-emerald-800",
+  "font_heading": "Rubik",
+  "font_body": "Rubik",
+  "font_google_import": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap",
+  "brand_personality": "מקצועי, חם, מטפח, עם דגש על יחסי אנוש וקהילה מקומית",
+  "logo_emoji": "Sparkles"
+}
